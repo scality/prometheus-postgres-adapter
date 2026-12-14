@@ -1,6 +1,6 @@
 module prometheus-postgres-adapter
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/gogo/protobuf v1.3.2
